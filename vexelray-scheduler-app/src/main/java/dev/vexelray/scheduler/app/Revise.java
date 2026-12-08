@@ -1,6 +1,6 @@
 package dev.vexelray.scheduler.app;
 
-import dev.vexelray.framework.api.Job;
+import dev.vexelray.runtime.api.Job;
 import dev.vexelray.scheduler.app.Messages.Edit;
 import dev.vexelray.scheduler.app.Messages.Seen;
 

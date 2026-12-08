@@ -1,6 +1,6 @@
 package dev.vexelray.scheduler.app;
 
-import dev.vexelray.framework.api.Subscribe;
+import dev.vexelray.runtime.api.Subscribe;
 import dev.vexelray.gui.core.Gui;
 import dev.vexelray.gui.core.input.Shortcut;
 import dev.vexelray.gui.keymap.Keymap;
@@ -31,7 +31,7 @@ import sibarum.tactroller.api.Modifier;
  * <p>Every edit goes to {@link Revise} on the job lane, because reviewing the week is the solver's work and longer
  * than a frame. Its answer, {@link Seen}, is drawn here, so every widget write happens on the GUI thread.
  */
-@dev.vexelray.framework.api.View
+@dev.vexelray.runtime.api.View
 final class Screen {
 
     private final Gui gui;
