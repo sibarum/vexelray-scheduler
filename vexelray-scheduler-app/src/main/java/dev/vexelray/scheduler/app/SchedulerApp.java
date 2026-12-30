@@ -13,9 +13,8 @@ import dev.vexelray.framework.automation.AutomationStarter;
  * anything connected now or earlier; {@code --automation.available=none} leaves them out of a run altogether. The
  * processor generates {@code SchedulerAppWiring} from this.
  *
- * <p>{@code icon} is the mark the window wears: the same file {@code src/main/rc/vexelray-scheduler-app.rc} links into the
- * executable, which the pom puts on the class path. Draw your own, render it to an {@code .ico}, and replace that
- * one file; see the README, <i>The icon</i>.
+ * <p>{@code icon} is the mark the window wears and the executable has, which the build makes from its drawing in
+ * {@code src/main/rc}; see the README, <i>The icon</i>.
  */
 @VexelApp(name = Scheduler.APP, title = Scheduler.TITLE, width = Scheduler.W, height = Scheduler.H,
         icon = Scheduler.ICON, starters = AutomationStarter.class)

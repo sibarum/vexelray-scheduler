@@ -46,9 +46,8 @@ public final class Scheduler {
     static final int H = 900;
 
     /**
-     * The mark, from the class path's root: {@code src/main/rc/vexelray-scheduler-app.ico}, which the pom also puts there and
-     * the executable links. It starts as the framework's own; replace the file, and the window, its taskbar button
-     * and the {@code .exe} all change together.
+     * The mark, from the class path's root: made from the drawing {@code src/main/rc/vexelray-scheduler-app.svg} by the build, which
+     * also links it into the {@code .exe}. Change the drawing and every icon changes; see the README, <i>The icon</i>.
      */
     static final String ICON = "/vexelray-scheduler-app.ico";
 

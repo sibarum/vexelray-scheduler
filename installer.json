@@ -16,7 +16,7 @@
       {
         "name": "vexelray-scheduler-app",
         "source": "vexelray-scheduler-app/target/vexelray-scheduler-app.exe",
-        "icon": "vexelray-scheduler-app/src/main/rc/vexelray-scheduler-app.ico",
+        "icon": "vexelray-scheduler-app/target/generated-rc/vexelray-scheduler-app.ico",
         "addToPath": true,
         "shortcuts": { "desktop": true, "startMenu": true, "label": "Scheduler" }
       },
